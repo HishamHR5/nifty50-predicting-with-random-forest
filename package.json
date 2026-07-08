@@ -1,0 +1,30 @@
+{
+  "name": "nifty10-signal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Research MVP: predict near-term Nifty 50 moves from Groww historical data. Not investment advice.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "tsx src/check.ts",
+    "train": "tsx src/train.ts",
+    "predict": "tsx src/predict.ts",
+    "signals": "tsx src/signals.ts",
+    "patterns": "tsx src/patterns.ts",
+    "grid": "tsx src/grid_search.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ml-random-forest": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "vitest": "^4.1.8"
+  }
+}
